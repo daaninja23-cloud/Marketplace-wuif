@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WUIF</title>
+    <meta name="description" content="WUIF es tu marketplace universitario. Compra y vende libros, apuntes, ropa y más en tu campus.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">WUIF</h1>
+            <nav class="nav" aria-label="Menú principal">
+                <a href="#productos" class="nav-link">Productos</a>
+                <a href="#publicar" class="nav-link">Publicar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="productos" class="section" aria-labelledby="productos-heading">
+            <div class="container">
+                <h2 id="productos-heading">Productos en Venta</h2>
+                <div id="product-list" class="product-grid">
+                    </div>
+            </div>
+        </section>
+
+        <section id="publicar" class="section" aria-labelledby="publicar-heading">
+            <div class="container">
+                <h2 id="publicar-heading">Publica tu Producto</h2>
+                <form id="product-form" class="product-form">
+                    <label for="product-name">Nombre del Producto</label>
+                    <input type="text" id="product-name" placeholder="Ej: Polera Nike" required>
+
+                    <label for="product-price">Precio (CLP)</label>
+                    <input type="number" id="product-price" placeholder="Ej: 15000" required>
+                    
+                    <label for="product-description">Descripción</label>
+                    <textarea id="product-description" placeholder="Ej: Talla M, color negro" required></textarea>
+                    
+                    <label for="product-image">Imagen (URL)</label>
+                    <input type="url" id="product-image" placeholder="Ej: https://..." required>
+                    
+                    <label for="product-contact">Contacto</label>
+                    <input type="text" id="product-contact" placeholder="Número de contacto o link de WhatsApp" required>
+                    
+                    <button type="submit">Publicar Producto</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 WUIF.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

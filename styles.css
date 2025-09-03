@@ -1,0 +1,163 @@
+/* --- Variables CSS: Para una personalización sencilla --- */
+:root {
+    --color-principal: #007bff;
+    --color-secundario: #f8f9fa;
+    --color-fondo-claro: #f4f4f4;
+    --color-texto-oscuro: #333;
+    --color-texto-claro: white;
+    --sombra-card: 0 4px 8px rgba(0,0,0,0.1);
+    --radio-borde: 8px;
+    --transicion-suave: 0.3s ease-in-out;
+}
+
+/* --- Estilos Generales --- */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    margin: 0;
+    line-height: 1.6;
+    background-color: var(--color-fondo-claro);
+    color: var(--color-texto-oscuro);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px; /* Pequeño padding para móviles */
+}
+
+/* --- Encabezado y Navegación --- */
+.header {
+    background-color: var(--color-principal);
+    color: var(--color-texto-claro);
+    padding: 1rem 0;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.nav-link {
+    color: var(--color-texto-claro);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: color var(--transicion-suave);
+}
+
+.nav-link:hover {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* --- Secciones de la Página --- */
+.section {
+    padding: 40px 0;
+}
+
+/* --- Estilos del Grid de Productos --- */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background: white;
+    padding: 20px;
+    border-radius: var(--radio-borde);
+    box-shadow: var(--sombra-card);
+    text-align: center;
+    transition: transform var(--transicion-suave), box-shadow var(--transicion-suave);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.product-card h4 {
+    margin: 10px 0;
+}
+
+/* --- Estilos del Formulario de Publicación --- */
+.product-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: var(--radio-borde);
+    box-shadow: var(--sombra-card);
+}
+
+.product-form label {
+    font-weight: bold;
+}
+
+.product-form input, .product-form textarea, .product-form button {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-sizing: border-box; /* Fundamental para el diseño responsivo */
+}
+
+.product-form input:focus, .product-form textarea:focus {
+    outline: none;
+    border-color: var(--color-principal);
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.product-form button {
+    background-color: var(--color-principal);
+    color: var(--color-texto-claro);
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+    transition: background-color var(--transicion-suave);
+}
+
+.product-form button:hover {
+    background-color: #0056b3;
+}
+
+/* --- Pie de Página --- */
+.footer {
+    background-color: var(--color-texto-oscuro);
+    color: var(--color-texto-claro);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* --- Media Queries (Para móviles) --- */
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav {
+        margin-top: 10px;
+    }
+
+    .nav-link {
+        margin: 0 10px;
+    }
+}
